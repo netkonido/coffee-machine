@@ -49,7 +49,7 @@ The coil voltage of the relay is 5V, requiring a level shifter to operate it. Th
 
 The Wemos board has an internal voltage divider for the ADC of the ESP, and a 3.3V output, the thermistor can be connected to these pins in order to measure the resistance and temperature. A calibration function is required to set the correct temperature.
 
-The votage required by the lcd screen is currently unknown, most likely 5V. Level shifters are required for control signals or an other method needs to be used. (control module with I2C)
+The votage required by the lcd screen is 5V. Level shifters are required for control signals or an other method needs to be used. (control module with I2C)
 
 The RTC Module can operate at 3.3V.
 
